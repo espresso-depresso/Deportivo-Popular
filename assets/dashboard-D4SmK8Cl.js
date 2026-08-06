@@ -1,0 +1,1 @@
+import{a as e,h as t,i as n,t as r,u as i}from"./runtime-core.esm-bundler-DORWLN9G.js";var a=i({__name:`dashboard`,setup(i){return(i,a)=>(t(),e(r,null,[a[0]||=n(`section`,null,null,-1),a[1]||=n(`section`,null,null,-1)],64))}});export{a as default};
