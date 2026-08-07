@@ -48,7 +48,7 @@ const buscar=async()=>{
         </div>
     </section>
 
-    <section class="font-Inter m-2 p-2">
+    <section class="font-Inter m-2 pr-2 pl-2 pb-5">
         <div class="rounded-2xl bg-black/45 border border-white/20 backdrop-blur-sm justify-between lg:col-span-2 grid grid-cols-2 gap-4">
             <div class="rounded-bl-xl rounded-tl-xl overflow-hidden">
                 <img src="../../img/img2.jpg" class="rounded-bl-xl rounded-tl-xl img-fluid h-full w-full object-cover" alt="imagen">

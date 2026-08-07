@@ -64,3 +64,5 @@ app.post('/api/login', async (req, res) => {
 app.listen(process.env.PORT || 3000, () => {
     console.log(`Servidor backend corriendo en http://localhost:${process.env.PORT || 3000}`);
 });
+
+//npx tsx server/index.ts para server
