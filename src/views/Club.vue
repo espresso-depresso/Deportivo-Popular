@@ -46,7 +46,7 @@ import { ref } from 'vue';
           </div>
         </div>
 
-        <div class="order-1 md:order-2 group relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl aspect-[4/3] bg-slate-800">
+        <div class="order-1 md:order-2 group relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl aspect-4/3 bg-slate-800">
           <div class="absolute inset-0 bg-gradient-to-t from-slate-950/40 to-transparent z-10"></div>
           <img 
            src="../img/img1.jpg" 
@@ -121,4 +121,5 @@ import { ref } from 'vue';
 
     </div>
   </main>
+  
 </template>

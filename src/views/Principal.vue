@@ -13,6 +13,7 @@ const categorias = ref([
 </script>
 
 <template>
+  
   <main class="overflow-x-hidden min-h-screen bg-[#1B1717] text-white font-Inter">
 
 
@@ -57,7 +58,7 @@ const categorias = ref([
           <p class="text-xs sm:text-sm text-white uppercase tracking-widest font-medium">Año de Fundación</p>
         </div>
         <div class="p-6 rounded-2xl bg-maroon/50 border border-white/20 backdrop-blur-sm text-center space-y-1">
-          <p class="text-2xl sm:text-4xl font-bold text-white font-Special">CONMEBOL</p>
+          <p class="text-xl sm:text-2xl font-bold text-white font-Special">CONMEBOL</p>
           <p class="text-xs sm:text-sm text-white uppercase tracking-widest font-medium">Liga Evolución</p>
         </div>
         <div class="p-6 rounded-2xl bg-maroon/50 border border-white/20 backdrop-blur-sm text-center space-y-1">

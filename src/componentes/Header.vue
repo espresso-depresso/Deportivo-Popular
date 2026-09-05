@@ -92,8 +92,8 @@ const toggleMenu = () => {
             hover:backdrop-blur-xl hover:to-transparent hover:bg-gold/50 font-bold
             hover:shadow-lg hover:scale-105">
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
-</svg></RouterLink>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+            </svg></RouterLink>
             </li>
         </ul>
         </div>
@@ -107,6 +107,9 @@ const toggleMenu = () => {
       <router-link to="/contactos" class="block rounded-md px-3 py-2 text-base font-medium font-Inter text-ember hover:bg-gold/50  hover:text-maroon">Contactos</router-link>
       <router-link to="/club" class="block rounded-md px-3 py-2 text-base font-medium font-Inter text-ember hover:bg-gold/50  hover:text-maroon">Club</router-link>
       <router-link to="/categorias" class="block rounded-md px-3 py-2 text-base font-medium font-Inter text-ember hover:bg-gold/50  hover:text-maroon">Categorias</router-link>
+      <router-link to="/login" class="block rounded-md px-3 py-2 text-base font-medium font-Inter text-ember hover:bg-gold/50  hover:text-maroon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+            </svg></router-link>
     </div>
   </el-disclosure>
 

@@ -4,7 +4,7 @@ import { ref } from 'vue';
 </script>
 
 <template>
-  <footer class="bg-maroon mt-auto border-t-gold border-t-4 overflow-hidden">
+  <footer class="bg-maroon mt-auto border-t-gold border-t-4 overflow-hidden z-50">
     <section class="grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-10 p-8 sm:p-12 items-start max-w-7xl mx-auto">
      <!--navegacion-->
       <div class="mx-auto flex items-center md:items-start flex-col gap-4"> 

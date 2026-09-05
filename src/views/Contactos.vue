@@ -130,4 +130,5 @@ import { ref } from 'vue';
       </div>
     </section>
   </main>
+  
 </template>

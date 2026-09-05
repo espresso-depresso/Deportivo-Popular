@@ -2,18 +2,37 @@
 import { ref } from 'vue';
 import Header from './componentes/Header.vue';
 import Footer from './componentes/Footer.vue';
+import { RouterView, useRoute} from 'vue-router';
 
-import Principal from './views/Principal.vue';
-import { RouterView } from 'vue-router';
+const route = useRoute();
+
+const checkAndClearExpiredToken= async() => {
+    const token = localStorage.getItem('token');
+    if (!token) return;
+
+    try {
+        const payload = JSON.parse(atob(token.split('.')[1]));
+        
+        if (Date.now() >= payload.exp * 1000) {
+        localStorage.removeItem('token');
+        console.log('Token expired and removed from localStorage.');
+        }
+    } catch (error) {
+        localStorage.removeItem('token');
+    }
+}
+
+checkAndClearExpiredToken();
+
 </script>
 
-<template>
+<template class="min-vh-100">
   <Header/>
 
   <main >
     <RouterView/>
   </main>
-<Footer/>
+<Footer v-if="!route.meta.hideFooter"/>
 
 </template>
 

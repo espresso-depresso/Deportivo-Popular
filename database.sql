@@ -18,7 +18,7 @@ CONSTRAINT fk_idUser
 
 CREATE TABLE IF NOT EXISTS categoria(
 idCategoria SERIAL PRIMARY KEY ,
-cantMax INT DEFAULT 20 CHECK(cantMax BETWEEN 1 AND 20) NOT NULL,
+cantMax INT DEFAULT 20 CHECK(cantMax BETWEEN 1 AND 30) NOT NULL,
 nombreCat VARCHAR(255) NOT NULL,
 idTrainer int NOT NULL,
 CONSTRAINT fk_idTrainer
@@ -41,6 +41,25 @@ CONSTRAINT fk_idUser
 CONSTRAINT fk_idCategoria
 	FOREIGN KEY (idCategoria)
 	REFERENCES categoria(idCategoria)
+);
+
+
+CREATE TABLE IF NOT EXISTS asistencia (
+    idAsistencia SERIAL PRIMARY KEY,
+    idPlayer INT REFERENCES player(idPlayer),
+    fecha DATE NOT NULL,
+    presente BOOLEAN DEFAULT TRUE,
+    motivoAusencia VARCHAR(255)
+);
+
+CREATE TABLE IF NOT EXISTS partidos (
+    idPartido SERIAL PRIMARY KEY,
+    idCategoria INT REFERENCES categoria(idCategoria),
+    rival VARCHAR(255) NOT NULL,
+    fechaHora TIMESTAMP NOT NULL,
+    condicion VARCHAR(50) CHECK (condicion IN ('local', 'visitante')),
+    golesFavor INT DEFAULT 0,
+    golesContra INT DEFAULT 0
 );
 
 SELECT * From Users;

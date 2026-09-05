@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Special+Gothic+Expanded+One&display=swap');
 
 @import "tailwindcss";
+@plugin "flowbite/plugin";
 
 @theme{
 --color-mahogany: #880d0d;
@@ -10,4 +11,15 @@
 --color-ember: #d31100;
 --font-Special: "Special Gothic Expanded One",sans-serif;
 --font-Inter: "Inter",sans-serif;
+}
+
+table td,
+table th {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+tbody td {
+  font-weight: 500;
+  color: #999999;
 }
